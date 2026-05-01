@@ -74,3 +74,31 @@ video {
     max-width: 800px;   /* largura da página */
     margin: 0 auto;     /* centraliza */
 }
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+a {
+    display: inline;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+}
